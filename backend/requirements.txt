@@ -1,0 +1,10 @@
+flask==3.0.*
+flask-cors==5.0.*
+gunicorn==23.0.*
+python-dotenv==1.0.*
+crewai==0.108.*
+crewai-tools==0.55.*
+chromadb==0.5.*
+beautifulsoup4==4.12.*
+pypdf==5.0.*
+python-docx==1.1.*
